@@ -192,9 +192,9 @@ Median: 35.0
 ## 📂 Project Structure
 
 ```text
-NumPy-Analyzer/
+P8NumPy-Analyzer/
 │
-├── NumPy Analyzer.ipynb
+├── NumPyAnalyzer.ipynb
 │
 └── README.md
 ```
